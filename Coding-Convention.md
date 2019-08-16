@@ -11,8 +11,8 @@
 The C# coding conventions are translated from [Id's Code Style](https://fabiensanglard.net/fd_proxy/doom3/CodeStyleConventions.pdf).
 
 ## General
-### Use real tabs that equal 4 spaces
-Make sure that your IDE is set to insert 4 spaces for a tab. 
+### Tabs
+Use real tabs that equal 4 spaces. Make sure that your IDE is set to insert 4 spaces for a tab. 
 
 ## Parentheses
 Pad parenthesised expressions with spaces to make it easier to read.
